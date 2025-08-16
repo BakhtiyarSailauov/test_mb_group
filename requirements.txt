@@ -1,0 +1,14 @@
+fastapi
+uvicorn[standard]
+SQLAlchemy
+asyncpg
+psycopg2-binary
+alembic
+celery
+redis
+python-multipart
+passlib[bcrypt]
+PyJWT
+python-docx
+PyPDF2
+aiosqlite
